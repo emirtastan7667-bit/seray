@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seray'a Özür</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0b0c10;
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 4em;
+            color: #ff00ff;
+            text-align: center;
+            text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #ff00ff, 0 0 40px #ff66ff;
+            animation: neonPulse 2s infinite alternate;
+        }
+
+        p {
+            font-size: 1.5em;
+            color: #ff99cc;
+            text-align: center;
+            max-width: 600px;
+            line-height: 1.6;
+            text-shadow: 0 0 5px #ff99cc, 0 0 10px #ff99cc;
+            margin: 20px;
+        }
+
+        @keyframes neonPulse {
+            from {
+                text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #ff00ff, 0 0 40px #ff66ff;
+            }
+            to {
+                text-shadow: 0 0 20px #ff66ff, 0 0 30px #ff66ff, 0 0 40px #ff99ff, 0 0 50px #ffccff;
+            }
+        }
+
+        .message {
+            margin-top: 50px;
+            font-size: 1.2em;
+            color: #ff66cc;
+            text-align: center;
+            animation: floatText 3s ease-in-out infinite;
+        }
+
+        @keyframes floatText {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .neon-button {
+            margin-top: 40px;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            color: #fff;
+            background-color: #ff33cc;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 0 10px #ff33cc, 0 0 20px #ff33cc;
+            transition: 0.3s;
+        }
+
+        .neon-button:hover {
+            box-shadow: 0 0 20px #ff66ff, 0 0 40px #ff66ff;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>Seray 💖</h1>
+    <p>Sevgilim, yanlış anlaşılmalar için çok üzgünüm.<br>
+       Seninle birlikte olmak hayatımın en değerli anı ve bunu kaybetmek istemem.<br>
+       Lütfen beni affet, kalbim sadece seninle dolu.</p>
+    <p class="message">✨ Özürlerimle… ✨</p>
+    <button class="neon-button" onclick="alert('Seni seviyorum Seray! 💖')">Seni Seviyorum 💖</button>
+</body>
+</html>
